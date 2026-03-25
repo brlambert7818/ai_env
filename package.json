@@ -1,0 +1,20 @@
+{
+  "name": "ai_env",
+  "version": "1.0.0",
+  "description": "This repository is a consolidated intelligence hub prepared for the upcoming environmental AI event hosted by **Inversa** (Inversa Leathers), focusing on their **Origin** platform. It integrates academic research, startup case studies, and practical code implementations to map the future of \"habitat intelligence\"—the intersection of AI, high-resolution remote sensing, and decentralized data systems used to manage restoration efforts at scale.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.31"
+  }
+}
